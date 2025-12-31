@@ -5,6 +5,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-06B6D4?style=flat-square&logo=tailwindcss)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-90%2B-green?style=flat-square&logo=lighthouse)
 
 A modern, production-ready tax management dashboard built with React, TypeScript, and TailwindCSS. This project was developed as part of the **Inkle Frontend Intern Assignment**.
 
@@ -12,34 +13,46 @@ A modern, production-ready tax management dashboard built with React, TypeScript
 
 ## 📸 Screenshots
 
-### Light Mode
+### Dashboard - Light Mode
 ![Light Mode Dashboard](./screenshots/light-mode.png)
 *Clean, professional dashboard with full tax record management*
 
-### Dark Mode
+### Dashboard - Dark Mode
 ![Dark Mode Dashboard](./screenshots/dark-mode.png)
 *Elegant dark theme for comfortable viewing*
 
-### Edit Modal
-![Edit Modal](./screenshots/edit-modal.png)
-*Intuitive edit interface with country search*
+### Edit Customer Modal - Dark Mode
+![Edit Modal Dark](./screenshots/edit-modal-dark.png)
+*Intuitive edit interface with dark theme support*
+
+### Country Search in Edit Modal
+![Edit Modal Search](./screenshots/edit-modal-search.png)
+*Searchable country dropdown with keyboard navigation*
+
+### Lighthouse Performance Score
+![Lighthouse Score](./screenshots/lighthouse-score.png)
+*90+ performance score with accessibility optimizations*
 
 ---
 
 ## ✨ Features
 
-### Core Features (Required)
-- ✅ **Data Table** - Built with `@tanstack/react-table` for powerful table functionality
-- ✅ **Edit Flow** - Click edit icon → Modal opens with pre-filled data
-- ✅ **Country Dropdown** - Fetches countries from API with search functionality
-- ✅ **Form Validation** - Zod schema validation with react-hook-form
-- ✅ **API Integration** - PUT request on save with optimistic updates
+### Core Features (Required) ✅
+| Feature | Status | Description |
+|---------|--------|-------------|
+| Data Table | ✅ | Built with `@tanstack/react-table` |
+| Edit Flow | ✅ | Click edit → Modal with pre-filled data |
+| Country Dropdown | ✅ | Fetches from API with search |
+| Form Validation | ✅ | Zod schema validation |
+| PUT API | ✅ | Saves changes with optimistic updates |
 
-### Bonus Features (All Implemented)
-- 🌓 **Dark Mode** - Seamless theme switching with system preference detection
-- 📥 **CSV Export** - Export filtered data to CSV format
-- 📄 **Pagination** - Client-side pagination with customizable page sizes
-- 🔍 **Advanced Filtering** - Filter by name, country, and more
+### Bonus Features (All Implemented) ✅
+| Feature | Status | Description |
+|---------|--------|-------------|
+| 🌓 Dark Mode | ✅ | Theme toggle with system preference detection |
+| 📥 CSV Export | ✅ | Export filtered data to CSV format |
+| 📄 Pagination | ✅ | Client-side with customizable page sizes |
+| 🔍 Advanced Filtering | ✅ | Filter by name, country, and more |
 
 ### Additional Features
 - 🔄 **Sorting** - Multi-column sorting (name, date, country)
@@ -48,6 +61,7 @@ A modern, production-ready tax management dashboard built with React, TypeScript
 - ⚡ **Optimistic Updates** - Instant UI feedback on mutations
 - 🎨 **Modern UI** - Pixel-perfect design following Figma specs
 - ♿ **Accessibility** - ARIA labels, keyboard navigation, contrast compliance
+- 📊 **Change Preview** - See before/after comparison before saving
 
 ---
 
@@ -156,9 +170,7 @@ src/
 
 ---
 
-## 📊 Performance
-
-Lighthouse scores for production build:
+## 📊 Performance (Lighthouse)
 
 | Metric | Score |
 |--------|-------|
@@ -172,23 +184,26 @@ Lighthouse scores for production build:
 - Manual chunk splitting for vendors
 - Terser minification with console removal
 - Async font loading
-- Image optimization
+- Proper ARIA labels and contrast ratios
 
 ---
 
-## 🤝 Contributing
+## 📄 Documentation
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+For detailed technical documentation including:
+- Architecture diagrams
+- Component hierarchy
+- State management patterns
+- API integration details
+- Challenges and solutions
+
+See [DOCUMENTATION.md](./DOCUMENTATION.md)
 
 ---
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ---
 
