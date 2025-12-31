@@ -75,10 +75,6 @@ TaxFlow is a complete implementation that meets **all mandatory and bonus requir
 ![Edit Modal Search](./screenshots/edit-modal-search.png)
 *Searchable dropdown with keyboard navigation and selection*
 
-### Lighthouse Performance
-![Lighthouse Score](./screenshots/lighthouse-score.png)
-*90+ scores across all metrics*
-
 ---
 
 ## Architecture

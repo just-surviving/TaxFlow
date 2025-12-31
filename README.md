@@ -5,7 +5,6 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=flat-square&logo=vite)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-4-06B6D4?style=flat-square&logo=tailwindcss)
-![Lighthouse](https://img.shields.io/badge/Lighthouse-90%2B-green?style=flat-square&logo=lighthouse)
 
 A modern, production-ready tax management dashboard built with React, TypeScript, and TailwindCSS. This project was developed as part of the **Inkle Frontend Intern Assignment**.
 
@@ -28,10 +27,6 @@ A modern, production-ready tax management dashboard built with React, TypeScript
 ### Country Search in Edit Modal
 ![Edit Modal Search](./screenshots/edit-modal-search.png)
 *Searchable country dropdown with keyboard navigation*
-
-### Lighthouse Performance Score
-![Lighthouse Score](./screenshots/lighthouse-score.png)
-*90+ performance score with accessibility optimizations*
 
 ---
 
